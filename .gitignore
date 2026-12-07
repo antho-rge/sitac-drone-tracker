@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+venv/
+.venv/
+data/
+*.npy
+*.png
+*.jpg
+*.mp4
+*.pt
