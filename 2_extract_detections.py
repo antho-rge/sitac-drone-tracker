@@ -3,18 +3,17 @@ import glob
 import json
 import numpy as np
 
-# Force les chemins relatifs à partir de l'emplacement exact de ce script
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
 OUTPUT_FILE = os.path.join(BASE_DIR, "detections_scenario.json")
 
 
-def load_sequence(drone_name, max_frames=150):
+def load_sequence(drone_name, max_frames=450):
     pattern = os.path.join(DATA_DIR, "V1", "filesystem_format", drone_name, "ground_truth", "*.npy")
     files = sorted(glob.glob(pattern))[:max_frames]
     if not files:
         raise FileNotFoundError(f"Aucun fichier trouvé pour {drone_name} dans {pattern}")
-    
+
     timestamps = []
     positions = []
     for f in files:
@@ -22,17 +21,16 @@ def load_sequence(drone_name, max_frames=150):
         pos = np.load(f, allow_pickle=True).astype(float)
         timestamps.append(ts)
         positions.append(pos)
-    
+
     t0 = timestamps[0]
     rel_times = [round(t - t0, 2) for t in timestamps]
     return rel_times, np.array(positions)
 
 
-print("Chargement des trajectoires réelles MMAUD...")
-t_avata, pos_avata = load_sequence("Avata", 150)
-t_m300, pos_m300 = load_sequence("M300", 150)
+print("Chargement des trajectoires étendues MMAUD (450 frames)...")
+t_avata, pos_avata = load_sequence("Avata", 450)
+t_m300, pos_m300 = load_sequence("M300", 450)
 
-# Décalage spatial léger du M300 pour bien voir 2 pistes distinctes
 pos_m300[:, 0] += 8.0
 pos_m300[:, 1] -= 5.0
 
@@ -45,10 +43,10 @@ for i in range(n_frames):
     t = t_avata[i]
     gt_avata = pos_avata[i]
     gt_m300 = pos_m300[i]
-    
+
     detections = []
-    
-    # 1. M300 (Coopératif) : émet Remote ID + vu par Radar
+
+    # 1. M300 (Coopératif)
     if np.random.rand() < 0.95:
         noisy_rid = gt_m300 + np.random.normal(0, 0.3, 3)
         detections.append({
@@ -71,7 +69,7 @@ for i in range(n_frames):
             "confidence": 0.85
         })
 
-    # 2. Avata (Intrus non-coopératif) : pas de Remote ID, vu par Radar + Caméra YOLO + Analyseur Spectre RF
+    # 2. Avata (Intrus non-coopératif)
     if np.random.rand() < 0.85:
         noisy_rad_avata = gt_avata + np.random.normal(0, 1.2, 3)
         detections.append({
@@ -82,7 +80,6 @@ for i in range(n_frames):
             "cooperative": None,
             "confidence": 0.82
         })
-        
     if np.random.rand() < 0.75:
         noisy_cam = gt_avata + np.random.normal(0, 0.8, 3)
         detections.append({
@@ -95,7 +92,6 @@ for i in range(n_frames):
             "confidence": round(float(np.random.uniform(0.72, 0.94)), 2)
         })
 
-    # Capteur RF (Analyseur de spectre) : fréquence + puissance RSSI selon la distance
     dist_avata = np.linalg.norm(gt_avata)
     rssi = round(-40.0 - 20.0 * np.log10(max(dist_avata, 1.0)) + np.random.normal(0, 1.5), 1)
     rf_alert = {
@@ -106,7 +102,7 @@ for i in range(n_frames):
         "signature": "DJI_O3_FPV_LINK"
     }
 
-    # 3. Fausses alarmes (oiseaux / bruit capteur) : 15 % de chance par frame
+    # 3. Fausses alarmes
     if np.random.rand() < 0.15:
         detections.append({
             "sensor": "RADAR",
@@ -131,4 +127,4 @@ for i in range(n_frames):
 with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
     json.dump(scenario, f, indent=2)
 
-print(f"Scénario généré avec succès : {OUTPUT_FILE} ({len(scenario)} frames, {os.path.getsize(OUTPUT_FILE)//1024} Ko)")
+print(f"Scénario généré : {OUTPUT_FILE} ({len(scenario)} frames)")
