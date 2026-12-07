@@ -1,0 +1,8243 @@
+[
+  {
+    "frame": 0,
+    "timestamp": 0.0,
+    "ground_truth": {
+      "Avata": [
+        5.232,
+        11.842,
+        0.445
+      ],
+      "M300": [
+        12.119,
+        5.87,
+        0.022
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.786,
+        "y": 5.966,
+        "z": 0.106,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 13.13,
+        "y": 5.401,
+        "z": 0.565,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.547,
+        "y": 10.733,
+        "z": -2.69,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.993,
+        "y": 11.032,
+        "z": 0.696,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.78
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 1,
+    "timestamp": 0.2,
+    "ground_truth": {
+      "Avata": [
+        5.24,
+        11.843,
+        0.531
+      ],
+      "M300": [
+        12.077,
+        5.844,
+        0.206
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.435,
+        "y": 6.612,
+        "z": 0.325,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.926,
+        "y": 6.22,
+        "z": -0.394,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.889,
+        "y": 10.617,
+        "z": 0.337,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.898,
+        "y": 10.866,
+        "z": 0.698,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.84
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -65.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 2,
+    "timestamp": 0.4,
+    "ground_truth": {
+      "Avata": [
+        5.251,
+        11.836,
+        0.619
+      ],
+      "M300": [
+        12.003,
+        5.831,
+        0.313
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "RADAR",
+        "x": 12.742,
+        "y": 6.002,
+        "z": 0.197,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.889,
+        "y": 12.764,
+        "z": -0.027,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.526,
+        "y": 10.425,
+        "z": 0.878,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.74
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 3,
+    "timestamp": 0.6,
+    "ground_truth": {
+      "Avata": [
+        5.257,
+        11.829,
+        0.693
+      ],
+      "M300": [
+        11.85,
+        5.817,
+        0.443
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 12.024,
+        "y": 6.083,
+        "z": 0.711,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.605,
+        "y": 4.978,
+        "z": 0.134,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.873,
+        "y": 11.68,
+        "z": -0.192,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.88
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 4,
+    "timestamp": 0.8,
+    "ground_truth": {
+      "Avata": [
+        5.268,
+        11.825,
+        0.786
+      ],
+      "M300": [
+        11.754,
+        5.798,
+        0.574
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.442,
+        "y": 5.775,
+        "z": 0.865,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.549,
+        "y": 5.762,
+        "z": 2.138,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.79,
+        "y": 11.752,
+        "z": -0.917,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.102,
+        "y": 11.649,
+        "z": 1.072,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.81
+      },
+      {
+        "sensor": "RADAR",
+        "x": -3.41,
+        "y": -8.551,
+        "z": 14.016,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 5,
+    "timestamp": 1.0,
+    "ground_truth": {
+      "Avata": [
+        5.28,
+        11.826,
+        0.878
+      ],
+      "M300": [
+        11.721,
+        5.774,
+        0.69
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.944,
+        "y": 6.048,
+        "z": 0.789,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 13.093,
+        "y": 5.949,
+        "z": 0.381,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.088,
+        "y": 11.355,
+        "z": -0.878,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -66.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 6,
+    "timestamp": 1.2,
+    "ground_truth": {
+      "Avata": [
+        5.288,
+        11.828,
+        0.954
+      ],
+      "M300": [
+        11.639,
+        5.738,
+        0.817
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.743,
+        "y": 5.874,
+        "z": 0.768,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 13.525,
+        "y": 5.912,
+        "z": 1.075,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.229,
+        "y": 10.293,
+        "z": 0.932,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.78
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 7,
+    "timestamp": 1.4,
+    "ground_truth": {
+      "Avata": [
+        5.292,
+        11.833,
+        1.049
+      ],
+      "M300": [
+        11.528,
+        5.711,
+        0.932
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.398,
+        "y": 5.855,
+        "z": 0.855,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.493,
+        "y": 4.543,
+        "z": 2.075,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.194,
+        "y": 10.871,
+        "z": 2.71,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.761,
+        "y": 13.585,
+        "z": 0.257,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.73
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 8,
+    "timestamp": 1.59,
+    "ground_truth": {
+      "Avata": [
+        5.284,
+        11.84,
+        1.144
+      ],
+      "M300": [
+        11.475,
+        5.685,
+        1.043
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.478,
+        "y": 5.575,
+        "z": 1.238,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.252,
+        "y": 4.765,
+        "z": 2.593,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.658,
+        "y": 11.583,
+        "z": 1.795,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.9
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 9,
+    "timestamp": 1.8,
+    "ground_truth": {
+      "Avata": [
+        5.271,
+        11.842,
+        1.221
+      ],
+      "M300": [
+        11.412,
+        5.645,
+        1.173
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.315,
+        "y": 5.583,
+        "z": 0.741,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.603,
+        "y": 6.167,
+        "z": 1.47,
+        "cooperative": null,
+        "confidence": 0.85
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 10,
+    "timestamp": 2.0,
+    "ground_truth": {
+      "Avata": [
+        5.257,
+        11.837,
+        1.317
+      ],
+      "M300": [
+        11.399,
+        5.611,
+        1.32
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.469,
+        "y": 5.699,
+        "z": 1.106,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.574,
+        "y": 4.394,
+        "z": 2.369,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.847,
+        "y": 10.668,
+        "z": 2.261,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.873,
+        "y": 12.852,
+        "z": 1.656,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": -0.291,
+        "y": -4.392,
+        "z": 4.416,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -60.9,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 11,
+    "timestamp": 2.2,
+    "ground_truth": {
+      "Avata": [
+        5.254,
+        11.829,
+        1.415
+      ],
+      "M300": [
+        11.369,
+        5.577,
+        1.455
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "RADAR",
+        "x": 11.646,
+        "y": 6.404,
+        "z": 1.468,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.998,
+        "y": 10.141,
+        "z": 1.374,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.397,
+        "y": 12.215,
+        "z": 1.237,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.72
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 12,
+    "timestamp": 2.4,
+    "ground_truth": {
+      "Avata": [
+        5.259,
+        11.824,
+        1.498
+      ],
+      "M300": [
+        11.319,
+        5.543,
+        1.558
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.183,
+        "y": 5.776,
+        "z": 1.871,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.977,
+        "y": 5.757,
+        "z": 0.312,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.552,
+        "y": 11.947,
+        "z": 1.544,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.91
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 13,
+    "timestamp": 2.6,
+    "ground_truth": {
+      "Avata": [
+        5.266,
+        11.824,
+        1.596
+      ],
+      "M300": [
+        11.229,
+        5.499,
+        1.661
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.941,
+        "y": 5.914,
+        "z": 1.932,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.625,
+        "y": 6.015,
+        "z": 5.513,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.863,
+        "y": 13.01,
+        "z": 1.875,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.407,
+        "y": 11.206,
+        "z": 1.407,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.85
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 14,
+    "timestamp": 2.8,
+    "ground_truth": {
+      "Avata": [
+        5.267,
+        11.823,
+        1.698
+      ],
+      "M300": [
+        11.169,
+        5.463,
+        1.735
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.008,
+        "y": 5.339,
+        "z": 1.759,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.697,
+        "y": 6.552,
+        "z": 1.8,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.974,
+        "y": 12.483,
+        "z": 0.173,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.303,
+        "y": 11.302,
+        "z": 3.413,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.88
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 15,
+    "timestamp": 3.0,
+    "ground_truth": {
+      "Avata": [
+        5.27,
+        11.818,
+        1.798
+      ],
+      "M300": [
+        11.135,
+        5.423,
+        1.843
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.45,
+        "y": 5.234,
+        "z": 1.709,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.466,
+        "y": 5.928,
+        "z": 2.709,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.869,
+        "y": 11.436,
+        "z": 2.179,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 3.98,
+        "y": 10.809,
+        "z": 2.532,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.93
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 16,
+    "timestamp": 3.2,
+    "ground_truth": {
+      "Avata": [
+        5.274,
+        11.813,
+        1.882
+      ],
+      "M300": [
+        11.123,
+        5.396,
+        1.968
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.618,
+        "y": 5.177,
+        "z": 1.585,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.567,
+        "y": 6.171,
+        "z": 1.042,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.202,
+        "y": 10.259,
+        "z": 1.756,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.58,
+        "y": 10.669,
+        "z": 1.53,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.8
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 17,
+    "timestamp": 3.4,
+    "ground_truth": {
+      "Avata": [
+        5.272,
+        11.811,
+        1.982
+      ],
+      "M300": [
+        11.105,
+        5.38,
+        2.116
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.227,
+        "y": 5.653,
+        "z": 2.055,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.166,
+        "y": 5.494,
+        "z": 2.778,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.534,
+        "y": 14.345,
+        "z": 2.806,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.329,
+        "y": 12.036,
+        "z": 1.484,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.74
+      },
+      {
+        "sensor": "RADAR",
+        "x": 17.579,
+        "y": -3.726,
+        "z": 2.654,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 18,
+    "timestamp": 3.6,
+    "ground_truth": {
+      "Avata": [
+        5.269,
+        11.813,
+        2.061
+      ],
+      "M300": [
+        11.112,
+        5.372,
+        2.249
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.973,
+        "y": 5.642,
+        "z": 2.341,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.483,
+        "y": 6.249,
+        "z": 2.801,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.417,
+        "y": 11.788,
+        "z": 2.202,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.733,
+        "y": 12.743,
+        "z": 3.303,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.89
+      },
+      {
+        "sensor": "RADAR",
+        "x": 21.102,
+        "y": 5.21,
+        "z": 12.57,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 19,
+    "timestamp": 3.8,
+    "ground_truth": {
+      "Avata": [
+        5.269,
+        11.816,
+        2.158
+      ],
+      "M300": [
+        11.125,
+        5.36,
+        2.411
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.053,
+        "y": 5.616,
+        "z": 2.329,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.779,
+        "y": 11.161,
+        "z": 3.832,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.78
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -60.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 20,
+    "timestamp": 4.0,
+    "ground_truth": {
+      "Avata": [
+        5.276,
+        11.823,
+        2.255
+      ],
+      "M300": [
+        11.14,
+        5.358,
+        2.527
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.781,
+        "y": 5.148,
+        "z": 2.524,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.115,
+        "y": 5.211,
+        "z": 1.701,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.89,
+        "y": 12.56,
+        "z": 3.884,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.472,
+        "y": 11.417,
+        "z": 1.878,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.74
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 21,
+    "timestamp": 4.25,
+    "ground_truth": {
+      "Avata": [
+        5.291,
+        11.829,
+        2.361
+      ],
+      "M300": [
+        11.15,
+        5.347,
+        2.585
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.496,
+        "y": 5.204,
+        "z": 2.385,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.51,
+        "y": 5.658,
+        "z": 4.06,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.928,
+        "y": 11.823,
+        "z": 1.542,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.253,
+        "y": 12.087,
+        "z": 1.699,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.88
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.7,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 22,
+    "timestamp": 4.45,
+    "ground_truth": {
+      "Avata": [
+        5.303,
+        11.832,
+        2.462
+      ],
+      "M300": [
+        11.158,
+        5.346,
+        2.601
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.185,
+        "y": 5.243,
+        "z": 2.738,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.386,
+        "y": 13.012,
+        "z": 3.03,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.346,
+        "y": 12.993,
+        "z": 3.229,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -60.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 23,
+    "timestamp": 4.69,
+    "ground_truth": {
+      "Avata": [
+        5.305,
+        11.843,
+        2.582
+      ],
+      "M300": [
+        11.173,
+        5.347,
+        2.596
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.718,
+        "y": 5.313,
+        "z": 2.889,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.333,
+        "y": 4.747,
+        "z": 0.472,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.674,
+        "y": 9.547,
+        "z": 3.017,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 24,
+    "timestamp": 4.91,
+    "ground_truth": {
+      "Avata": [
+        5.304,
+        11.853,
+        2.682
+      ],
+      "M300": [
+        11.191,
+        5.351,
+        2.587
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.339,
+        "y": 4.955,
+        "z": 3.137,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.245,
+        "y": 11.627,
+        "z": 2.919,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.8
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 25,
+    "timestamp": 5.1,
+    "ground_truth": {
+      "Avata": [
+        5.302,
+        11.861,
+        2.765
+      ],
+      "M300": [
+        11.203,
+        5.347,
+        2.575
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.169,
+        "y": 5.718,
+        "z": 2.097,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.604,
+        "y": 5.606,
+        "z": 2.878,
+        "cooperative": null,
+        "confidence": 0.85
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -60.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 26,
+    "timestamp": 5.3,
+    "ground_truth": {
+      "Avata": [
+        5.297,
+        11.873,
+        2.866
+      ],
+      "M300": [
+        11.226,
+        5.354,
+        2.575
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.32,
+        "y": 5.26,
+        "z": 2.096,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.347,
+        "y": 5.869,
+        "z": 3.287,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.947,
+        "y": 10.88,
+        "z": 2.501,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.538,
+        "y": 11.966,
+        "z": 3.81,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.84
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 27,
+    "timestamp": 5.5,
+    "ground_truth": {
+      "Avata": [
+        5.289,
+        11.884,
+        2.966
+      ],
+      "M300": [
+        11.23,
+        5.363,
+        2.574
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.924,
+        "y": 5.283,
+        "z": 3.021,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.108,
+        "y": 6.422,
+        "z": 0.815,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.352,
+        "y": 11.72,
+        "z": 3.207,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -65.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 28,
+    "timestamp": 5.7,
+    "ground_truth": {
+      "Avata": [
+        5.289,
+        11.894,
+        3.064
+      ],
+      "M300": [
+        11.209,
+        5.356,
+        2.556
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.698,
+        "y": 5.34,
+        "z": 2.671,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.176,
+        "y": 6.479,
+        "z": 1.114,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.729,
+        "y": 10.766,
+        "z": 2.448,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 29,
+    "timestamp": 5.89,
+    "ground_truth": {
+      "Avata": [
+        5.297,
+        11.904,
+        3.144
+      ],
+      "M300": [
+        11.209,
+        5.362,
+        2.545
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.075,
+        "y": 5.219,
+        "z": 2.301,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.65,
+        "y": 5.255,
+        "z": 1.51,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.366,
+        "y": 9.164,
+        "z": 3.022,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 30,
+    "timestamp": 6.1,
+    "ground_truth": {
+      "Avata": [
+        5.316,
+        11.918,
+        3.246
+      ],
+      "M300": [
+        11.232,
+        5.375,
+        2.552
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.198,
+        "y": 5.309,
+        "z": 2.736,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.989,
+        "y": 4.828,
+        "z": 1.324,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.497,
+        "y": 13.559,
+        "z": 5.22,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.116,
+        "y": 12.6,
+        "z": 2.456,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.92
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.896,
+        "y": 6.305,
+        "z": 4.395,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -58.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 31,
+    "timestamp": 6.35,
+    "ground_truth": {
+      "Avata": [
+        5.346,
+        11.928,
+        3.374
+      ],
+      "M300": [
+        11.243,
+        5.368,
+        2.563
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.579,
+        "y": 5.312,
+        "z": 2.548,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.596,
+        "y": 4.287,
+        "z": 4.25,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.404,
+        "y": 10.879,
+        "z": 3.37,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.565,
+        "y": 12.359,
+        "z": 2.544,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.78
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.9,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 32,
+    "timestamp": 6.55,
+    "ground_truth": {
+      "Avata": [
+        5.36,
+        11.93,
+        3.454
+      ],
+      "M300": [
+        11.25,
+        5.373,
+        2.58
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.676,
+        "y": 5.655,
+        "z": 2.589,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.378,
+        "y": 4.722,
+        "z": 2.093,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.366,
+        "y": 11.276,
+        "z": 0.451,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "RADAR",
+        "x": 0.914,
+        "y": 23.779,
+        "z": 13.117,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 33,
+    "timestamp": 6.75,
+    "ground_truth": {
+      "Avata": [
+        5.379,
+        11.933,
+        3.556
+      ],
+      "M300": [
+        11.256,
+        5.364,
+        2.586
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.039,
+        "y": 5.204,
+        "z": 2.745,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.464,
+        "y": 3.695,
+        "z": 3.13,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.701,
+        "y": 10.73,
+        "z": 3.892,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 3.186,
+        "y": 12.141,
+        "z": 2.832,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.78
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 34,
+    "timestamp": 6.95,
+    "ground_truth": {
+      "Avata": [
+        5.396,
+        11.945,
+        3.642
+      ],
+      "M300": [
+        11.268,
+        5.34,
+        2.587
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.348,
+        "y": 5.296,
+        "z": 2.464,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.274,
+        "y": 4.763,
+        "z": 3.422,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.04,
+        "y": 11.077,
+        "z": 6.562,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.858,
+        "y": 11.782,
+        "z": 3.939,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.93
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 35,
+    "timestamp": 7.15,
+    "ground_truth": {
+      "Avata": [
+        5.414,
+        11.958,
+        3.746
+      ],
+      "M300": [
+        11.271,
+        5.302,
+        2.584
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.418,
+        "y": 5.776,
+        "z": 2.548,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.385,
+        "y": 4.814,
+        "z": 2.151,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.066,
+        "y": 13.2,
+        "z": 1.097,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 36,
+    "timestamp": 7.35,
+    "ground_truth": {
+      "Avata": [
+        5.419,
+        11.968,
+        3.83
+      ],
+      "M300": [
+        11.279,
+        5.287,
+        2.585
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.668,
+        "y": 4.985,
+        "z": 2.023,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.928,
+        "y": 3.707,
+        "z": 2.601,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.133,
+        "y": 12.045,
+        "z": 3.122,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.93
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 37,
+    "timestamp": 7.6,
+    "ground_truth": {
+      "Avata": [
+        5.418,
+        11.982,
+        3.954
+      ],
+      "M300": [
+        11.312,
+        5.308,
+        2.606
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.414,
+        "y": 5.183,
+        "z": 2.796,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 8.143,
+        "y": 11.431,
+        "z": 2.934,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.626,
+        "y": 12.304,
+        "z": 3.676,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.9
+      },
+      {
+        "sensor": "RADAR",
+        "x": 18.858,
+        "y": -9.9,
+        "z": 6.562,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 38,
+    "timestamp": 7.8,
+    "ground_truth": {
+      "Avata": [
+        5.411,
+        11.988,
+        4.051
+      ],
+      "M300": [
+        11.314,
+        5.304,
+        2.61
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.186,
+        "y": 5.138,
+        "z": 2.899,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.287,
+        "y": 5.718,
+        "z": 4.486,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.141,
+        "y": 11.373,
+        "z": 4.256,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.08,
+        "y": 12.512,
+        "z": 4.007,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.75
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 39,
+    "timestamp": 8.0,
+    "ground_truth": {
+      "Avata": [
+        5.389,
+        11.989,
+        4.127
+      ],
+      "M300": [
+        11.321,
+        5.305,
+        2.611
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 12.114,
+        "y": 5.839,
+        "z": 2.788,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.69,
+        "y": 10.621,
+        "z": 2.517,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.899,
+        "y": 11.197,
+        "z": 4.026,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.94
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -59.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 40,
+    "timestamp": 8.2,
+    "ground_truth": {
+      "Avata": [
+        5.358,
+        11.982,
+        4.164
+      ],
+      "M300": [
+        11.342,
+        5.328,
+        2.626
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.5,
+        "y": 5.649,
+        "z": 2.452,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.33,
+        "y": 3.673,
+        "z": 3.45,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.446,
+        "y": 13.506,
+        "z": 3.182,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.15,
+        "y": 10.779,
+        "z": 3.968,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.83
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 41,
+    "timestamp": 8.4,
+    "ground_truth": {
+      "Avata": [
+        5.32,
+        11.96,
+        4.201
+      ],
+      "M300": [
+        11.343,
+        5.341,
+        2.632
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.667,
+        "y": 4.787,
+        "z": 2.327,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.94,
+        "y": 11.002,
+        "z": 4.003,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "RADAR",
+        "x": 14.998,
+        "y": -6.604,
+        "z": 13.573,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -58.9,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 42,
+    "timestamp": 8.61,
+    "ground_truth": {
+      "Avata": [
+        5.297,
+        11.941,
+        4.223
+      ],
+      "M300": [
+        11.334,
+        5.334,
+        2.634
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.352,
+        "y": 6.105,
+        "z": 2.302,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.079,
+        "y": 6.838,
+        "z": -0.017,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.607,
+        "y": 10.528,
+        "z": 4.468,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.171,
+        "y": 11.319,
+        "z": 3.335,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.73
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -60.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 43,
+    "timestamp": 8.8,
+    "ground_truth": {
+      "Avata": [
+        5.287,
+        11.937,
+        4.23
+      ],
+      "M300": [
+        11.312,
+        5.326,
+        2.626
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.285,
+        "y": 5.335,
+        "z": 2.414,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.583,
+        "y": 4.802,
+        "z": 3.115,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.866,
+        "y": 11.662,
+        "z": 5.207,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 44,
+    "timestamp": 9.0,
+    "ground_truth": {
+      "Avata": [
+        5.283,
+        11.944,
+        4.233
+      ],
+      "M300": [
+        11.318,
+        5.347,
+        2.631
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.994,
+        "y": 5.531,
+        "z": 2.809,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.009,
+        "y": 3.677,
+        "z": 4.396,
+        "cooperative": null,
+        "confidence": 0.85
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 45,
+    "timestamp": 9.2,
+    "ground_truth": {
+      "Avata": [
+        5.296,
+        11.966,
+        4.23
+      ],
+      "M300": [
+        11.328,
+        5.375,
+        2.643
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.083,
+        "y": 5.602,
+        "z": 2.219,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.246,
+        "y": 7.071,
+        "z": 2.854,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.18,
+        "y": 13.132,
+        "z": 4.193,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 46,
+    "timestamp": 9.4,
+    "ground_truth": {
+      "Avata": [
+        5.305,
+        11.989,
+        4.221
+      ],
+      "M300": [
+        11.302,
+        5.418,
+        2.642
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.285,
+        "y": 5.013,
+        "z": 2.865,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.014,
+        "y": 5.518,
+        "z": 1.012,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.967,
+        "y": 13.224,
+        "z": 4.788,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.601,
+        "y": 13.246,
+        "z": 3.418,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.92
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 47,
+    "timestamp": 9.59,
+    "ground_truth": {
+      "Avata": [
+        5.306,
+        12.016,
+        4.203
+      ],
+      "M300": [
+        11.294,
+        5.432,
+        2.653
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.107,
+        "y": 5.44,
+        "z": 2.808,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.568,
+        "y": 3.998,
+        "z": 3.234,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.198,
+        "y": 10.394,
+        "z": 3.032,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.149,
+        "y": 13.681,
+        "z": 3.959,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.93
+      },
+      {
+        "sensor": "RADAR",
+        "x": -4.509,
+        "y": 8.803,
+        "z": 1.72,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 48,
+    "timestamp": 9.8,
+    "ground_truth": {
+      "Avata": [
+        5.3,
+        12.033,
+        4.179
+      ],
+      "M300": [
+        11.281,
+        5.421,
+        2.649
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.491,
+        "y": 4.914,
+        "z": 2.945,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.246,
+        "y": 7.192,
+        "z": 2.022,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 7.475,
+        "y": 12.633,
+        "z": 4.818,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.797,
+        "y": 10.777,
+        "z": 3.597,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.92
+      },
+      {
+        "sensor": "RADAR",
+        "x": 23.009,
+        "y": 2.84,
+        "z": 3.592,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 49,
+    "timestamp": 10.0,
+    "ground_truth": {
+      "Avata": [
+        5.291,
+        12.038,
+        4.154
+      ],
+      "M300": [
+        11.255,
+        5.397,
+        2.635
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.369,
+        "y": 5.58,
+        "z": 2.803,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.336,
+        "y": 4.943,
+        "z": 3.268,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.807,
+        "y": 12.287,
+        "z": 4.48,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.897,
+        "y": -3.106,
+        "z": 13.942,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.7,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 50,
+    "timestamp": 10.22,
+    "ground_truth": {
+      "Avata": [
+        5.274,
+        12.036,
+        4.119
+      ],
+      "M300": [
+        11.212,
+        5.383,
+        2.612
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "RADAR",
+        "x": 5.308,
+        "y": 12.071,
+        "z": 5.245,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.861,
+        "y": 10.911,
+        "z": 4.52,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.75
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 51,
+    "timestamp": 10.46,
+    "ground_truth": {
+      "Avata": [
+        5.256,
+        12.033,
+        4.07
+      ],
+      "M300": [
+        11.204,
+        5.382,
+        2.608
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.06,
+        "y": 5.326,
+        "z": 2.476,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.553,
+        "y": 6.425,
+        "z": 3.476,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.595,
+        "y": 12.132,
+        "z": 5.349,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -60.9,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 52,
+    "timestamp": 10.66,
+    "ground_truth": {
+      "Avata": [
+        5.241,
+        12.025,
+        4.016
+      ],
+      "M300": [
+        11.197,
+        5.361,
+        2.613
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.992,
+        "y": 5.637,
+        "z": 2.707,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.223,
+        "y": 9.915,
+        "z": 2.969,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.876,
+        "y": 10.95,
+        "z": 3.281,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.79
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -65.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 53,
+    "timestamp": 10.85,
+    "ground_truth": {
+      "Avata": [
+        5.235,
+        12.022,
+        3.97
+      ],
+      "M300": [
+        11.203,
+        5.339,
+        2.621
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.841,
+        "y": 5.289,
+        "z": 2.373,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.336,
+        "y": 12.328,
+        "z": 4.103,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.85
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 54,
+    "timestamp": 11.05,
+    "ground_truth": {
+      "Avata": [
+        5.237,
+        12.02,
+        3.907
+      ],
+      "M300": [
+        11.236,
+        5.344,
+        2.63
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.081,
+        "y": 5.165,
+        "z": 2.797,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.614,
+        "y": 6.765,
+        "z": 2.06,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.65,
+        "y": 11.569,
+        "z": 3.06,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.675,
+        "y": 13.258,
+        "z": 5.343,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.74
+      },
+      {
+        "sensor": "RADAR",
+        "x": 20.55,
+        "y": 23.226,
+        "z": 13.07,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 55,
+    "timestamp": 11.25,
+    "ground_truth": {
+      "Avata": [
+        5.243,
+        12.018,
+        3.85
+      ],
+      "M300": [
+        11.265,
+        5.346,
+        2.639
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.44,
+        "y": 5.544,
+        "z": 3.242,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.516,
+        "y": 4.089,
+        "z": 3.523,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.102,
+        "y": 11.397,
+        "z": 4.118,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -67.9,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 56,
+    "timestamp": 11.45,
+    "ground_truth": {
+      "Avata": [
+        5.246,
+        12.007,
+        3.768
+      ],
+      "M300": [
+        11.28,
+        5.352,
+        2.637
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.019,
+        "y": 5.75,
+        "z": 2.298,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.864,
+        "y": 4.993,
+        "z": 3.228,
+        "cooperative": null,
+        "confidence": 0.85
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 57,
+    "timestamp": 11.65,
+    "ground_truth": {
+      "Avata": [
+        5.245,
+        11.999,
+        3.68
+      ],
+      "M300": [
+        11.303,
+        5.359,
+        2.641
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.623,
+        "y": 5.71,
+        "z": 3.056,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.952,
+        "y": 4.989,
+        "z": 1.808,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.687,
+        "y": 11.527,
+        "z": 3.715,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.268,
+        "y": 12.653,
+        "z": 2.489,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.94
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.7,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 58,
+    "timestamp": 11.9,
+    "ground_truth": {
+      "Avata": [
+        5.237,
+        11.995,
+        3.572
+      ],
+      "M300": [
+        11.324,
+        5.378,
+        2.643
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.548,
+        "y": 5.286,
+        "z": 2.709,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.862,
+        "y": 5.426,
+        "z": 3.852,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.084,
+        "y": 12.136,
+        "z": 3.899,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.73
+      },
+      {
+        "sensor": "RADAR",
+        "x": 8.287,
+        "y": -1.165,
+        "z": 9.693,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 59,
+    "timestamp": 12.1,
+    "ground_truth": {
+      "Avata": [
+        5.228,
+        12.0,
+        3.495
+      ],
+      "M300": [
+        11.312,
+        5.393,
+        2.637
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.004,
+        "y": 5.503,
+        "z": 2.479,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.878,
+        "y": 5.327,
+        "z": 2.082,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 7.485,
+        "y": 10.524,
+        "z": 3.282,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.22,
+        "y": 11.18,
+        "z": 4.826,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 60,
+    "timestamp": 12.35,
+    "ground_truth": {
+      "Avata": [
+        5.216,
+        12.018,
+        3.373
+      ],
+      "M300": [
+        11.303,
+        5.409,
+        2.639
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "RADAR",
+        "x": 12.012,
+        "y": 6.059,
+        "z": 2.539,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.743,
+        "y": 14.01,
+        "z": 4.45,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.051,
+        "y": 11.017,
+        "z": 4.528,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.91
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.9,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 61,
+    "timestamp": 12.6,
+    "ground_truth": {
+      "Avata": [
+        5.213,
+        12.035,
+        3.259
+      ],
+      "M300": [
+        11.299,
+        5.432,
+        2.646
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.291,
+        "y": 5.645,
+        "z": 2.863,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.942,
+        "y": 6.762,
+        "z": 2.843,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.063,
+        "y": 10.798,
+        "z": 3.199,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.671,
+        "y": 13.475,
+        "z": 3.227,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.73
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 62,
+    "timestamp": 12.8,
+    "ground_truth": {
+      "Avata": [
+        5.207,
+        12.039,
+        3.182
+      ],
+      "M300": [
+        11.294,
+        5.446,
+        2.651
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.104,
+        "y": 5.745,
+        "z": 2.568,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.268,
+        "y": 4.994,
+        "z": 0.227,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.435,
+        "y": 10.727,
+        "z": 3.629,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.59,
+        "y": 11.266,
+        "z": 3.144,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.77
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -59.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 63,
+    "timestamp": 13.0,
+    "ground_truth": {
+      "Avata": [
+        5.188,
+        12.036,
+        3.08
+      ],
+      "M300": [
+        11.291,
+        5.448,
+        2.656
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.284,
+        "y": 5.185,
+        "z": 2.667,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.29,
+        "y": 5.166,
+        "z": 4.454,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.957,
+        "y": 11.444,
+        "z": 2.546,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.307,
+        "y": 12.776,
+        "z": 3.128,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.88
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 64,
+    "timestamp": 13.2,
+    "ground_truth": {
+      "Avata": [
+        5.156,
+        12.027,
+        2.982
+      ],
+      "M300": [
+        11.292,
+        5.448,
+        2.666
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.118,
+        "y": 5.775,
+        "z": 2.7,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.242,
+        "y": 7.523,
+        "z": 1.977,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.712,
+        "y": 12.272,
+        "z": 1.744,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 65,
+    "timestamp": 13.4,
+    "ground_truth": {
+      "Avata": [
+        5.13,
+        12.018,
+        2.919
+      ],
+      "M300": [
+        11.288,
+        5.452,
+        2.684
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.806,
+        "y": 5.583,
+        "z": 2.695,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.408,
+        "y": 4.95,
+        "z": 2.896,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.821,
+        "y": 10.016,
+        "z": 3.398,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.648,
+        "y": 10.527,
+        "z": 2.197,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.8
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 66,
+    "timestamp": 13.6,
+    "ground_truth": {
+      "Avata": [
+        5.117,
+        11.997,
+        2.862
+      ],
+      "M300": [
+        11.279,
+        5.45,
+        2.721
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.593,
+        "y": 5.774,
+        "z": 2.709,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.899,
+        "y": 10.106,
+        "z": 4.634,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.221,
+        "y": 12.319,
+        "z": 2.314,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.92
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 67,
+    "timestamp": 13.8,
+    "ground_truth": {
+      "Avata": [
+        5.114,
+        11.983,
+        2.834
+      ],
+      "M300": [
+        11.281,
+        5.436,
+        2.785
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.08,
+        "y": 5.428,
+        "z": 3.137,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.125,
+        "y": 6.498,
+        "z": 0.551,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.397,
+        "y": 11.548,
+        "z": 1.491,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 68,
+    "timestamp": 14.0,
+    "ground_truth": {
+      "Avata": [
+        5.113,
+        11.976,
+        2.812
+      ],
+      "M300": [
+        11.277,
+        5.433,
+        2.847
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.903,
+        "y": 4.966,
+        "z": 2.765,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.354,
+        "y": 4.15,
+        "z": 3.843,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.521,
+        "y": 12.755,
+        "z": 1.142,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.834,
+        "y": 11.697,
+        "z": 2.555,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.91
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -59.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 69,
+    "timestamp": 14.26,
+    "ground_truth": {
+      "Avata": [
+        5.118,
+        11.975,
+        2.802
+      ],
+      "M300": [
+        11.272,
+        5.438,
+        2.935
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.181,
+        "y": 5.551,
+        "z": 2.837,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.721,
+        "y": 6.165,
+        "z": 2.987,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.961,
+        "y": 10.733,
+        "z": 2.574,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.477,
+        "y": 12.708,
+        "z": 3.079,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -65.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 70,
+    "timestamp": 14.45,
+    "ground_truth": {
+      "Avata": [
+        5.119,
+        11.973,
+        2.796
+      ],
+      "M300": [
+        11.275,
+        5.442,
+        3.04
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 12.157,
+        "y": 5.161,
+        "z": 3.233,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.652,
+        "y": 7.356,
+        "z": 2.849,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.379,
+        "y": 11.936,
+        "z": 5.201,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.279,
+        "y": 12.813,
+        "z": 3.681,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.77
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -60.7,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 71,
+    "timestamp": 14.65,
+    "ground_truth": {
+      "Avata": [
+        5.113,
+        11.973,
+        2.789
+      ],
+      "M300": [
+        11.269,
+        5.442,
+        3.125
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.038,
+        "y": 5.531,
+        "z": 3.426,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.017,
+        "y": 7.056,
+        "z": 3.578,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 6.064,
+        "y": 10.991,
+        "z": 3.267,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.9
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 72,
+    "timestamp": 14.85,
+    "ground_truth": {
+      "Avata": [
+        5.104,
+        11.97,
+        2.787
+      ],
+      "M300": [
+        11.253,
+        5.433,
+        3.248
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.289,
+        "y": 5.124,
+        "z": 2.865,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.609,
+        "y": 4.442,
+        "z": 1.095,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.552,
+        "y": 11.249,
+        "z": 2.991,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.544,
+        "y": 11.42,
+        "z": 4.589,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.8
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 73,
+    "timestamp": 15.1,
+    "ground_truth": {
+      "Avata": [
+        5.076,
+        11.956,
+        2.779
+      ],
+      "M300": [
+        11.248,
+        5.433,
+        3.354
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.586,
+        "y": 5.086,
+        "z": 2.894,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.271,
+        "y": 7.873,
+        "z": 4.738,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.753,
+        "y": 11.652,
+        "z": 3.25,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -63.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 74,
+    "timestamp": 15.3,
+    "ground_truth": {
+      "Avata": [
+        5.058,
+        11.931,
+        2.778
+      ],
+      "M300": [
+        11.24,
+        5.435,
+        3.461
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.156,
+        "y": 5.139,
+        "z": 3.13,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.328,
+        "y": 5.832,
+        "z": 4.976,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.986,
+        "y": 10.752,
+        "z": 2.508,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.283,
+        "y": 12.372,
+        "z": 4.255,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.74
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 75,
+    "timestamp": 15.5,
+    "ground_truth": {
+      "Avata": [
+        5.035,
+        11.88,
+        2.776
+      ],
+      "M300": [
+        11.22,
+        5.434,
+        3.556
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.215,
+        "y": 5.6,
+        "z": 3.624,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.585,
+        "y": 5.906,
+        "z": 3.696,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.094,
+        "y": 11.928,
+        "z": 1.933,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.505,
+        "y": 12.799,
+        "z": 2.535,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.92
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -64.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 76,
+    "timestamp": 15.7,
+    "ground_truth": {
+      "Avata": [
+        5.013,
+        11.821,
+        2.775
+      ],
+      "M300": [
+        11.228,
+        5.439,
+        3.681
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.02,
+        "y": 5.351,
+        "z": 4.055,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.467,
+        "y": 4.657,
+        "z": 5.904,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.527,
+        "y": 12.581,
+        "z": 3.271,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.992,
+        "y": 13.12,
+        "z": 1.545,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.81
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 77,
+    "timestamp": 15.9,
+    "ground_truth": {
+      "Avata": [
+        4.963,
+        11.727,
+        2.773
+      ],
+      "M300": [
+        11.229,
+        5.431,
+        3.784
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.988,
+        "y": 5.923,
+        "z": 4.287,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.676,
+        "y": 5.734,
+        "z": 3.25,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.508,
+        "y": 11.482,
+        "z": 2.075,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.152,
+        "y": 11.257,
+        "z": 2.615,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.83
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.9,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 78,
+    "timestamp": 16.1,
+    "ground_truth": {
+      "Avata": [
+        4.89,
+        11.626,
+        2.767
+      ],
+      "M300": [
+        11.232,
+        5.43,
+        3.88
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.765,
+        "y": 4.832,
+        "z": 3.992,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.927,
+        "y": 7.376,
+        "z": 3.62,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.962,
+        "y": 12.296,
+        "z": 2.858,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.097,
+        "y": 12.129,
+        "z": 2.035,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 79,
+    "timestamp": 16.35,
+    "ground_truth": {
+      "Avata": [
+        4.761,
+        11.477,
+        2.756
+      ],
+      "M300": [
+        11.24,
+        5.432,
+        3.961
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.567,
+        "y": 5.615,
+        "z": 3.633,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.508,
+        "y": 11.537,
+        "z": 3.737,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.86
+      },
+      {
+        "sensor": "RADAR",
+        "x": 18.043,
+        "y": 16.281,
+        "z": 10.922,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 80,
+    "timestamp": 16.6,
+    "ground_truth": {
+      "Avata": [
+        4.651,
+        11.341,
+        2.744
+      ],
+      "M300": [
+        11.247,
+        5.433,
+        4.059
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.154,
+        "y": 5.112,
+        "z": 3.792,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.41,
+        "y": 5.941,
+        "z": 2.956,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.067,
+        "y": 12.345,
+        "z": 2.782,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.716,
+        "y": 11.262,
+        "z": 3.48,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.91
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 81,
+    "timestamp": 16.8,
+    "ground_truth": {
+      "Avata": [
+        4.542,
+        11.185,
+        2.735
+      ],
+      "M300": [
+        11.249,
+        5.436,
+        4.148
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.097,
+        "y": 5.365,
+        "z": 3.792,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.896,
+        "y": 5.465,
+        "z": 4.139,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.272,
+        "y": 11.422,
+        "z": 5.693,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 82,
+    "timestamp": 17.0,
+    "ground_truth": {
+      "Avata": [
+        4.435,
+        11.014,
+        2.729
+      ],
+      "M300": [
+        11.251,
+        5.432,
+        4.205
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.931,
+        "y": 5.341,
+        "z": 4.022,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.064,
+        "y": 5.94,
+        "z": 4.259,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.512,
+        "y": 8.644,
+        "z": 1.601,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.319,
+        "y": 11.446,
+        "z": 1.703,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.86
+      },
+      {
+        "sensor": "RADAR",
+        "x": 24.795,
+        "y": -12.689,
+        "z": 10.73,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 83,
+    "timestamp": 17.21,
+    "ground_truth": {
+      "Avata": [
+        4.325,
+        10.826,
+        2.721
+      ],
+      "M300": [
+        11.247,
+        5.429,
+        4.225
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "RADAR",
+        "x": 12.738,
+        "y": 4.815,
+        "z": 3.922,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.343,
+        "y": 9.952,
+        "z": 0.88,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.055,
+        "y": 8.783,
+        "z": 3.468,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.75
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 84,
+    "timestamp": 17.42,
+    "ground_truth": {
+      "Avata": [
+        4.232,
+        10.634,
+        2.712
+      ],
+      "M300": [
+        11.246,
+        5.427,
+        4.23
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.543,
+        "y": 5.789,
+        "z": 4.135,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.669,
+        "y": 2.836,
+        "z": 3.684,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.703,
+        "y": 9.441,
+        "z": 2.675,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.19,
+        "y": 10.507,
+        "z": 2.69,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.75
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 85,
+    "timestamp": 17.61,
+    "ground_truth": {
+      "Avata": [
+        4.174,
+        10.462,
+        2.704
+      ],
+      "M300": [
+        11.245,
+        5.421,
+        4.231
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.554,
+        "y": 5.287,
+        "z": 3.968,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 8.968,
+        "y": 4.751,
+        "z": 5.271,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.255,
+        "y": 9.974,
+        "z": 2.598,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.911,
+        "y": 11.056,
+        "z": 2.944,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.86
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 86,
+    "timestamp": 17.8,
+    "ground_truth": {
+      "Avata": [
+        4.129,
+        10.288,
+        2.698
+      ],
+      "M300": [
+        11.245,
+        5.413,
+        4.229
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.295,
+        "y": 5.439,
+        "z": 4.746,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.88,
+        "y": 5.598,
+        "z": 2.882,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.963,
+        "y": 11.105,
+        "z": 4.088,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.078,
+        "y": 10.864,
+        "z": 3.495,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.86
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 87,
+    "timestamp": 18.0,
+    "ground_truth": {
+      "Avata": [
+        4.077,
+        10.067,
+        2.69
+      ],
+      "M300": [
+        11.245,
+        5.409,
+        4.228
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.33,
+        "y": 5.132,
+        "z": 4.42,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.47,
+        "y": 4.766,
+        "z": 5.155,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.299,
+        "y": 10.473,
+        "z": 3.121,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.75
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -59.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 88,
+    "timestamp": 18.2,
+    "ground_truth": {
+      "Avata": [
+        4.026,
+        9.856,
+        2.686
+      ],
+      "M300": [
+        11.245,
+        5.406,
+        4.225
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.066,
+        "y": 5.022,
+        "z": 3.703,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.297,
+        "y": 5.185,
+        "z": 3.948,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.714,
+        "y": 9.39,
+        "z": 2.552,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.89
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -60.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 89,
+    "timestamp": 18.4,
+    "ground_truth": {
+      "Avata": [
+        3.976,
+        9.703,
+        2.681
+      ],
+      "M300": [
+        11.246,
+        5.406,
+        4.223
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.512,
+        "y": 5.626,
+        "z": 3.912,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.749,
+        "y": 5.806,
+        "z": 3.572,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.013,
+        "y": 7.913,
+        "z": 3.274,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.555,
+        "y": 9.896,
+        "z": 4.762,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.79
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -58.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 90,
+    "timestamp": 18.6,
+    "ground_truth": {
+      "Avata": [
+        3.902,
+        9.515,
+        2.676
+      ],
+      "M300": [
+        11.251,
+        5.409,
+        4.224
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.438,
+        "y": 5.222,
+        "z": 4.368,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.042,
+        "y": 4.558,
+        "z": 3.644,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.609,
+        "y": 10.379,
+        "z": 4.412,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.86,
+        "y": 9.027,
+        "z": 2.569,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.89
+      },
+      {
+        "sensor": "RADAR",
+        "x": 14.829,
+        "y": -6.901,
+        "z": 14.413,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -60.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 91,
+    "timestamp": 18.8,
+    "ground_truth": {
+      "Avata": [
+        3.832,
+        9.345,
+        2.671
+      ],
+      "M300": [
+        11.254,
+        5.415,
+        4.222
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.987,
+        "y": 5.284,
+        "z": 4.439,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.385,
+        "y": 11.417,
+        "z": 2.191,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -62.9,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 92,
+    "timestamp": 19.0,
+    "ground_truth": {
+      "Avata": [
+        3.78,
+        9.201,
+        2.666
+      ],
+      "M300": [
+        11.259,
+        5.423,
+        4.221
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.696,
+        "y": 5.773,
+        "z": 4.049,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.707,
+        "y": 7.981,
+        "z": 3.657,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.001,
+        "y": 11.435,
+        "z": 4.93,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.599,
+        "y": 9.675,
+        "z": 3.289,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.83
+      },
+      {
+        "sensor": "RADAR",
+        "x": -12.658,
+        "y": -1.63,
+        "z": 11.989,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 93,
+    "timestamp": 19.2,
+    "ground_truth": {
+      "Avata": [
+        3.72,
+        9.003,
+        2.661
+      ],
+      "M300": [
+        11.263,
+        5.429,
+        4.222
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.29,
+        "y": 5.872,
+        "z": 3.879,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.07,
+        "y": 4.586,
+        "z": 4.086,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 5.536,
+        "y": 9.76,
+        "z": 1.432,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.203,
+        "y": 8.723,
+        "z": 2.87,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.81
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -60.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 94,
+    "timestamp": 19.4,
+    "ground_truth": {
+      "Avata": [
+        3.647,
+        8.794,
+        2.653
+      ],
+      "M300": [
+        11.269,
+        5.431,
+        4.224
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.595,
+        "y": 5.284,
+        "z": 3.888,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.741,
+        "y": 6.203,
+        "z": 2.328,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 3.784,
+        "y": 9.62,
+        "z": 2.497,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.91
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -59.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 95,
+    "timestamp": 19.6,
+    "ground_truth": {
+      "Avata": [
+        3.577,
+        8.622,
+        2.643
+      ],
+      "M300": [
+        11.269,
+        5.439,
+        4.223
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.109,
+        "y": 5.431,
+        "z": 4.754,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.169,
+        "y": 6.217,
+        "z": 4.578,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.26,
+        "y": 9.542,
+        "z": 4.116,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -61.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 96,
+    "timestamp": 19.8,
+    "ground_truth": {
+      "Avata": [
+        3.472,
+        8.397,
+        2.637
+      ],
+      "M300": [
+        11.269,
+        5.446,
+        4.222
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.002,
+        "y": 5.193,
+        "z": 3.945,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.762,
+        "y": 5.174,
+        "z": 4.201,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.575,
+        "y": 8.519,
+        "z": 1.28,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.061,
+        "y": 8.172,
+        "z": 2.69,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.93
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.752,
+        "y": -4.594,
+        "z": 11.231,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -58.7,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 97,
+    "timestamp": 20.0,
+    "ground_truth": {
+      "Avata": [
+        3.355,
+        8.17,
+        2.628
+      ],
+      "M300": [
+        11.271,
+        5.454,
+        4.221
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "RADAR",
+        "x": 10.16,
+        "y": 6.021,
+        "z": 2.888,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 5.287,
+        "y": 7.524,
+        "z": 2.375,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.75
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -60.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 98,
+    "timestamp": 20.2,
+    "ground_truth": {
+      "Avata": [
+        3.241,
+        7.94,
+        2.623
+      ],
+      "M300": [
+        11.276,
+        5.461,
+        4.222
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.033,
+        "y": 5.156,
+        "z": 4.24,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.452,
+        "y": 7.499,
+        "z": 1.63,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 3.309,
+        "y": 6.927,
+        "z": 2.576,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.93
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -58.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 99,
+    "timestamp": 20.4,
+    "ground_truth": {
+      "Avata": [
+        3.141,
+        7.741,
+        2.616
+      ],
+      "M300": [
+        11.282,
+        5.463,
+        4.224
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.553,
+        "y": 5.649,
+        "z": 4.842,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.679,
+        "y": 5.52,
+        "z": 3.577,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.071,
+        "y": 6.966,
+        "z": 1.657,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 4.071,
+        "y": 7.126,
+        "z": 1.459,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.91
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -58.7,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 100,
+    "timestamp": 20.6,
+    "ground_truth": {
+      "Avata": [
+        3.014,
+        7.472,
+        2.603
+      ],
+      "M300": [
+        11.291,
+        5.452,
+        4.232
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.203,
+        "y": 4.983,
+        "z": 4.497,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.213,
+        "y": 4.479,
+        "z": 4.226,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.503,
+        "y": 8.85,
+        "z": 2.739,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.864,
+        "y": 7.762,
+        "z": 3.698,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.86
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -59.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 101,
+    "timestamp": 20.8,
+    "ground_truth": {
+      "Avata": [
+        2.92,
+        7.251,
+        2.595
+      ],
+      "M300": [
+        11.294,
+        5.417,
+        4.235
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.678,
+        "y": 5.562,
+        "z": 3.981,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.128,
+        "y": 4.989,
+        "z": 3.97,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 3.307,
+        "y": 6.814,
+        "z": 2.182,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.92
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -59.7,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 102,
+    "timestamp": 21.0,
+    "ground_truth": {
+      "Avata": [
+        2.808,
+        6.971,
+        2.583
+      ],
+      "M300": [
+        11.289,
+        5.369,
+        4.238
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.416,
+        "y": 5.376,
+        "z": 4.662,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.533,
+        "y": 7.485,
+        "z": 2.358,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 3.597,
+        "y": 6.997,
+        "z": 2.369,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.84
+      },
+      {
+        "sensor": "RADAR",
+        "x": 14.26,
+        "y": -7.504,
+        "z": 13.014,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -57.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 103,
+    "timestamp": 21.2,
+    "ground_truth": {
+      "Avata": [
+        2.696,
+        6.662,
+        2.562
+      ],
+      "M300": [
+        11.271,
+        5.29,
+        4.237
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.369,
+        "y": 5.832,
+        "z": 4.342,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.588,
+        "y": 5.172,
+        "z": 2.115,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.967,
+        "y": 6.064,
+        "z": 3.753,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 3.369,
+        "y": 7.1,
+        "z": 2.371,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.75
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -58.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 104,
+    "timestamp": 21.4,
+    "ground_truth": {
+      "Avata": [
+        2.606,
+        6.423,
+        2.544
+      ],
+      "M300": [
+        11.249,
+        5.196,
+        4.235
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.478,
+        "y": 5.574,
+        "z": 3.779,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.493,
+        "y": 5.6,
+        "z": 4.21,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.053,
+        "y": 5.475,
+        "z": 3.978,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.709,
+        "y": 6.649,
+        "z": 2.337,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.77
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -58.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 105,
+    "timestamp": 21.6,
+    "ground_truth": {
+      "Avata": [
+        2.492,
+        6.134,
+        2.521
+      ],
+      "M300": [
+        11.232,
+        5.109,
+        4.234
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.465,
+        "y": 4.528,
+        "z": 4.272,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.746,
+        "y": 5.289,
+        "z": 4.585,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.079,
+        "y": 4.68,
+        "z": 3.522,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.882,
+        "y": 3.414,
+        "z": 13.104,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -56.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 106,
+    "timestamp": 21.8,
+    "ground_truth": {
+      "Avata": [
+        2.386,
+        5.839,
+        2.503
+      ],
+      "M300": [
+        11.206,
+        4.989,
+        4.233
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.776,
+        "y": 5.064,
+        "z": 4.214,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.67,
+        "y": 4.898,
+        "z": 4.565,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.615,
+        "y": 5.316,
+        "z": 3.403,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "RADAR",
+        "x": 23.512,
+        "y": 14.067,
+        "z": 5.267,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -55.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 107,
+    "timestamp": 22.0,
+    "ground_truth": {
+      "Avata": [
+        2.314,
+        5.605,
+        2.492
+      ],
+      "M300": [
+        11.176,
+        4.854,
+        4.233
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.361,
+        "y": 5.052,
+        "z": 4.117,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.543,
+        "y": 6.693,
+        "z": 4.009,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.895,
+        "y": 3.343,
+        "z": 2.137,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.471,
+        "y": 4.751,
+        "z": 3.252,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.92
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -53.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 108,
+    "timestamp": 22.25,
+    "ground_truth": {
+      "Avata": [
+        2.215,
+        5.255,
+        2.481
+      ],
+      "M300": [
+        11.147,
+        4.735,
+        4.232
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.368,
+        "y": 4.54,
+        "z": 4.257,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.841,
+        "y": 4.513,
+        "z": 2.672,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.74
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -55.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 109,
+    "timestamp": 22.46,
+    "ground_truth": {
+      "Avata": [
+        2.137,
+        4.95,
+        2.475
+      ],
+      "M300": [
+        11.108,
+        4.581,
+        4.232
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.301,
+        "y": 4.777,
+        "z": 5.038,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.454,
+        "y": 2.751,
+        "z": 4.743,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 3.236,
+        "y": 6.24,
+        "z": 3.527,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.85
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -57.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 110,
+    "timestamp": 22.7,
+    "ground_truth": {
+      "Avata": [
+        2.045,
+        4.578,
+        2.468
+      ],
+      "M300": [
+        11.063,
+        4.414,
+        4.232
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.298,
+        "y": 4.337,
+        "z": 3.511,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.187,
+        "y": 4.965,
+        "z": 4.276,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.079,
+        "y": 4.452,
+        "z": 2.247,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.556,
+        "y": 4.549,
+        "z": 2.124,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.93
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -56.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 111,
+    "timestamp": 22.9,
+    "ground_truth": {
+      "Avata": [
+        1.987,
+        4.342,
+        2.467
+      ],
+      "M300": [
+        11.026,
+        4.277,
+        4.232
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.161,
+        "y": 3.905,
+        "z": 3.964,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.356,
+        "y": 3.967,
+        "z": 3.48,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.563,
+        "y": 7.619,
+        "z": 2.919,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.843,
+        "y": 4.513,
+        "z": 1.865,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.75
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -54.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 112,
+    "timestamp": 23.1,
+    "ground_truth": {
+      "Avata": [
+        1.929,
+        4.091,
+        2.467
+      ],
+      "M300": [
+        10.971,
+        4.094,
+        4.231
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.322,
+        "y": 3.974,
+        "z": 4.035,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.168,
+        "y": 2.51,
+        "z": 4.498,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.539,
+        "y": 5.196,
+        "z": 1.816,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -55.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 113,
+    "timestamp": 23.3,
+    "ground_truth": {
+      "Avata": [
+        1.93,
+        3.982,
+        2.471
+      ],
+      "M300": [
+        10.909,
+        3.905,
+        4.23
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.953,
+        "y": 4.388,
+        "z": 4.499,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.077,
+        "y": 1.695,
+        "z": 3.341,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.561,
+        "y": 3.824,
+        "z": 2.563,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 2.339,
+        "y": 3.847,
+        "z": 3.452,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.8
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -52.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 114,
+    "timestamp": 23.51,
+    "ground_truth": {
+      "Avata": [
+        1.96,
+        3.957,
+        2.475
+      ],
+      "M300": [
+        10.85,
+        3.748,
+        4.224
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 11.062,
+        "y": 3.818,
+        "z": 4.51,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.137,
+        "y": 3.807,
+        "z": 3.479,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.92,
+        "y": 3.707,
+        "z": 2.32,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 0.454,
+        "y": 2.389,
+        "z": 3.061,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.88
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -52.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 115,
+    "timestamp": 23.7,
+    "ground_truth": {
+      "Avata": [
+        1.99,
+        3.962,
+        2.478
+      ],
+      "M300": [
+        10.776,
+        3.555,
+        4.219
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.905,
+        "y": 3.197,
+        "z": 4.495,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.511,
+        "y": 4.988,
+        "z": 4.747,
+        "cooperative": null,
+        "confidence": 0.85
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -53.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 116,
+    "timestamp": 23.9,
+    "ground_truth": {
+      "Avata": [
+        2.025,
+        3.979,
+        2.481
+      ],
+      "M300": [
+        10.7,
+        3.345,
+        4.215
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.149,
+        "y": 3.696,
+        "z": 4.691,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.479,
+        "y": 2.254,
+        "z": 3.805,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 0.868,
+        "y": 3.462,
+        "z": 2.541,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.896,
+        "y": 3.529,
+        "z": 2.314,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.81
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -52.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 117,
+    "timestamp": 24.1,
+    "ground_truth": {
+      "Avata": [
+        2.042,
+        3.984,
+        2.485
+      ],
+      "M300": [
+        10.631,
+        3.137,
+        4.214
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.276,
+        "y": 3.705,
+        "z": 4.075,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.157,
+        "y": 3.123,
+        "z": 4.76,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.05,
+        "y": 2.666,
+        "z": 2.051,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.835,
+        "y": 5.263,
+        "z": 2.934,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.75
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -54.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 118,
+    "timestamp": 24.35,
+    "ground_truth": {
+      "Avata": [
+        2.058,
+        3.973,
+        2.496
+      ],
+      "M300": [
+        10.572,
+        2.959,
+        4.214
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.644,
+        "y": 3.23,
+        "z": 3.752,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.086,
+        "y": 1.765,
+        "z": 4.357,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.945,
+        "y": 4.273,
+        "z": 2.233,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 3.04,
+        "y": 3.342,
+        "z": 2.0,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.73
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -56.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 119,
+    "timestamp": 24.56,
+    "ground_truth": {
+      "Avata": [
+        2.063,
+        3.964,
+        2.513
+      ],
+      "M300": [
+        10.491,
+        2.723,
+        4.212
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.232,
+        "y": 3.011,
+        "z": 3.664,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 12.565,
+        "y": 1.803,
+        "z": 1.681,
+        "cooperative": null,
+        "confidence": 0.85
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -54.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 120,
+    "timestamp": 24.75,
+    "ground_truth": {
+      "Avata": [
+        2.062,
+        3.96,
+        2.529
+      ],
+      "M300": [
+        10.398,
+        2.437,
+        4.211
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.03,
+        "y": 2.586,
+        "z": 4.072,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.292,
+        "y": 0.913,
+        "z": 4.452,
+        "cooperative": null,
+        "confidence": 0.85
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -53.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 121,
+    "timestamp": 24.95,
+    "ground_truth": {
+      "Avata": [
+        2.058,
+        3.961,
+        2.555
+      ],
+      "M300": [
+        10.338,
+        2.239,
+        4.212
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.869,
+        "y": 2.13,
+        "z": 4.296,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.96,
+        "y": 1.869,
+        "z": 4.589,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.023,
+        "y": 4.268,
+        "z": 3.81,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.333,
+        "y": 3.438,
+        "z": 2.079,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.83
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -52.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 122,
+    "timestamp": 25.15,
+    "ground_truth": {
+      "Avata": [
+        2.055,
+        3.968,
+        2.588
+      ],
+      "M300": [
+        10.259,
+        1.981,
+        4.212
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.617,
+        "y": 1.88,
+        "z": 4.337,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.845,
+        "y": 5.367,
+        "z": 2.342,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -53.4,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 123,
+    "timestamp": 25.35,
+    "ground_truth": {
+      "Avata": [
+        2.053,
+        3.973,
+        2.617
+      ],
+      "M300": [
+        10.157,
+        1.667,
+        4.212
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 9.275,
+        "y": 1.661,
+        "z": 4.096,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.109,
+        "y": 2.768,
+        "z": 3.802,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.156,
+        "y": 3.221,
+        "z": 3.652,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.624,
+        "y": 4.659,
+        "z": 3.029,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.75
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -53.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 124,
+    "timestamp": 25.55,
+    "ground_truth": {
+      "Avata": [
+        2.05,
+        3.98,
+        2.661
+      ],
+      "M300": [
+        10.074,
+        1.4,
+        4.214
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.431,
+        "y": 1.612,
+        "z": 4.319,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 11.144,
+        "y": 0.58,
+        "z": 4.19,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.24,
+        "y": 3.806,
+        "z": 1.71,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -54.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 125,
+    "timestamp": 25.76,
+    "ground_truth": {
+      "Avata": [
+        2.043,
+        3.983,
+        2.709
+      ],
+      "M300": [
+        10.004,
+        1.172,
+        4.216
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.013,
+        "y": 1.355,
+        "z": 4.077,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.784,
+        "y": 1.831,
+        "z": 5.154,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.849,
+        "y": 3.132,
+        "z": 1.511,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.432,
+        "y": 4.647,
+        "z": 2.554,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.79
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -56.7,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 126,
+    "timestamp": 25.95,
+    "ground_truth": {
+      "Avata": [
+        2.033,
+        3.982,
+        2.748
+      ],
+      "M300": [
+        9.913,
+        0.885,
+        4.215
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "RADAR",
+        "x": 9.78,
+        "y": 2.246,
+        "z": 2.906,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.043,
+        "y": 5.186,
+        "z": 5.373,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.001,
+        "y": 4.149,
+        "z": 2.354,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.77
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -53.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 127,
+    "timestamp": 26.15,
+    "ground_truth": {
+      "Avata": [
+        2.018,
+        3.97,
+        2.804
+      ],
+      "M300": [
+        9.842,
+        0.66,
+        4.216
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 10.01,
+        "y": 0.314,
+        "z": 4.235,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.817,
+        "y": -1.109,
+        "z": 3.521,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.527,
+        "y": 3.219,
+        "z": 2.822,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.756,
+        "y": 4.094,
+        "z": 3.464,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.79
+      },
+      {
+        "sensor": "RADAR",
+        "x": -0.591,
+        "y": -4.184,
+        "z": 12.798,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -55.7,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 128,
+    "timestamp": 26.35,
+    "ground_truth": {
+      "Avata": [
+        2.004,
+        3.958,
+        2.856
+      ],
+      "M300": [
+        9.757,
+        0.372,
+        4.217
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 9.835,
+        "y": 0.43,
+        "z": 4.472,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.619,
+        "y": 0.306,
+        "z": 6.198,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.711,
+        "y": 5.07,
+        "z": 4.014,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -52.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 129,
+    "timestamp": 26.6,
+    "ground_truth": {
+      "Avata": [
+        2.0,
+        3.953,
+        2.942
+      ],
+      "M300": [
+        9.674,
+        0.09,
+        4.215
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "RADAR",
+        "x": 9.056,
+        "y": -0.226,
+        "z": 4.831,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.444,
+        "y": 4.443,
+        "z": 2.792,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 0.845,
+        "y": 2.117,
+        "z": 2.502,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.8
+      },
+      {
+        "sensor": "RADAR",
+        "x": 15.703,
+        "y": 1.66,
+        "z": 12.511,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -56.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 130,
+    "timestamp": 26.8,
+    "ground_truth": {
+      "Avata": [
+        2.004,
+        3.958,
+        3.013
+      ],
+      "M300": [
+        9.596,
+        -0.187,
+        4.216
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 9.782,
+        "y": -0.529,
+        "z": 4.528,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.52,
+        "y": 0.784,
+        "z": 5.818,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.456,
+        "y": 2.876,
+        "z": 1.969,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 2.904,
+        "y": 5.197,
+        "z": 2.403,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.76
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -55.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 131,
+    "timestamp": 27.0,
+    "ground_truth": {
+      "Avata": [
+        2.009,
+        3.966,
+        3.057
+      ],
+      "M300": [
+        9.535,
+        -0.401,
+        4.217
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 9.716,
+        "y": -0.389,
+        "z": 3.916,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 8.01,
+        "y": -1.535,
+        "z": 3.999,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": -1.158,
+        "y": 6.861,
+        "z": 3.999,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 2.439,
+        "y": 3.933,
+        "z": 4.672,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.79
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -54.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 132,
+    "timestamp": 27.2,
+    "ground_truth": {
+      "Avata": [
+        2.017,
+        3.972,
+        3.099
+      ],
+      "M300": [
+        9.459,
+        -0.666,
+        4.218
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 9.59,
+        "y": -0.66,
+        "z": 4.42,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.051,
+        "y": 0.315,
+        "z": 3.476,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 0.53,
+        "y": 2.211,
+        "z": 3.296,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "RADAR",
+        "x": 20.942,
+        "y": 16.328,
+        "z": 11.925,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -54.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 133,
+    "timestamp": 27.39,
+    "ground_truth": {
+      "Avata": [
+        2.021,
+        3.966,
+        3.127
+      ],
+      "M300": [
+        9.383,
+        -0.92,
+        4.22
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 8.903,
+        "y": -1.169,
+        "z": 4.189,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 7.74,
+        "y": -1.615,
+        "z": 4.179,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": -0.373,
+        "y": -5.985,
+        "z": 3.742,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -53.9,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 134,
+    "timestamp": 27.6,
+    "ground_truth": {
+      "Avata": [
+        2.018,
+        3.948,
+        3.142
+      ],
+      "M300": [
+        9.322,
+        -1.124,
+        4.221
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 9.337,
+        "y": -0.74,
+        "z": 4.388,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.647,
+        "y": -1.494,
+        "z": 2.923,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 3.911,
+        "y": 2.975,
+        "z": 1.633,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -55.1,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 135,
+    "timestamp": 27.78,
+    "ground_truth": {
+      "Avata": [
+        1.999,
+        3.898,
+        3.159
+      ],
+      "M300": [
+        9.243,
+        -1.379,
+        4.22
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 8.693,
+        "y": -1.706,
+        "z": 4.174,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.004,
+        "y": 1.946,
+        "z": 2.523,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 2.179,
+        "y": 3.754,
+        "z": 4.257,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.84
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -55.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 136,
+    "timestamp": 27.98,
+    "ground_truth": {
+      "Avata": [
+        1.968,
+        3.825,
+        3.169
+      ],
+      "M300": [
+        9.174,
+        -1.632,
+        4.221
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 9.149,
+        "y": -1.497,
+        "z": 4.333,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 7.576,
+        "y": -1.17,
+        "z": 6.246,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 0.333,
+        "y": 4.021,
+        "z": 3.218,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 2.309,
+        "y": 3.841,
+        "z": 2.655,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -53.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 137,
+    "timestamp": 28.16,
+    "ground_truth": {
+      "Avata": [
+        1.923,
+        3.729,
+        3.176
+      ],
+      "M300": [
+        9.123,
+        -1.83,
+        4.223
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 9.54,
+        "y": -1.478,
+        "z": 4.292,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 7.919,
+        "y": -2.144,
+        "z": 4.222,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.665,
+        "y": 3.48,
+        "z": 3.931,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 0.908,
+        "y": 4.435,
+        "z": 2.815,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.88
+      },
+      {
+        "sensor": "RADAR",
+        "x": 4.236,
+        "y": 11.497,
+        "z": 2.659,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -54.7,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 138,
+    "timestamp": 28.4,
+    "ground_truth": {
+      "Avata": [
+        1.818,
+        3.544,
+        3.182
+      ],
+      "M300": [
+        9.056,
+        -2.083,
+        4.223
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 8.794,
+        "y": -1.859,
+        "z": 4.168,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.039,
+        "y": 5.13,
+        "z": 4.885,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -55.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 139,
+    "timestamp": 28.6,
+    "ground_truth": {
+      "Avata": [
+        1.712,
+        3.364,
+        3.181
+      ],
+      "M300": [
+        8.993,
+        -2.335,
+        4.224
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 9.35,
+        "y": -2.513,
+        "z": 4.346,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 7.413,
+        "y": -3.547,
+        "z": 4.955,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": -0.12,
+        "y": 3.403,
+        "z": 3.438,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.56,
+        "y": 3.449,
+        "z": 3.648,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -53.0,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 140,
+    "timestamp": 28.8,
+    "ground_truth": {
+      "Avata": [
+        1.621,
+        3.206,
+        3.18
+      ],
+      "M300": [
+        8.942,
+        -2.535,
+        4.226
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 9.732,
+        "y": -2.301,
+        "z": 4.139,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.519,
+        "y": 4.415,
+        "z": 2.019,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.85
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -53.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 141,
+    "timestamp": 29.0,
+    "ground_truth": {
+      "Avata": [
+        1.512,
+        2.987,
+        3.176
+      ],
+      "M300": [
+        8.881,
+        -2.781,
+        4.228
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 8.771,
+        "y": -2.647,
+        "z": 4.231,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.591,
+        "y": -2.344,
+        "z": 4.632,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.756,
+        "y": 3.876,
+        "z": 2.033,
+        "cooperative": null,
+        "confidence": 0.82
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -52.6,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 142,
+    "timestamp": 29.2,
+    "ground_truth": {
+      "Avata": [
+        1.404,
+        2.763,
+        3.176
+      ],
+      "M300": [
+        8.824,
+        -3.019,
+        4.228
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 8.673,
+        "y": -3.044,
+        "z": 4.332,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 8.337,
+        "y": -2.329,
+        "z": 1.669,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 0.1,
+        "y": 1.46,
+        "z": 3.992,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 0.485,
+        "y": 2.561,
+        "z": 4.083,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.79
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -51.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 143,
+    "timestamp": 29.4,
+    "ground_truth": {
+      "Avata": [
+        1.322,
+        2.582,
+        3.173
+      ],
+      "M300": [
+        8.8,
+        -3.122,
+        4.224
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 8.506,
+        "y": -2.887,
+        "z": 4.148,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 10.26,
+        "y": -4.842,
+        "z": 3.625,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 1.597,
+        "y": 1.585,
+        "z": 3.8,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "RADAR",
+        "x": -4.387,
+        "y": 9.062,
+        "z": 5.152,
+        "cooperative": null,
+        "confidence": 0.45
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -51.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 144,
+    "timestamp": 29.6,
+    "ground_truth": {
+      "Avata": [
+        1.236,
+        2.351,
+        3.171
+      ],
+      "M300": [
+        8.794,
+        -3.19,
+        4.228
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 8.825,
+        "y": -3.305,
+        "z": 4.303,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 6.484,
+        "y": -3.033,
+        "z": 5.31,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 2.431,
+        "y": 2.627,
+        "z": 3.768,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 0.898,
+        "y": 2.893,
+        "z": 2.742,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.8
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -51.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 145,
+    "timestamp": 29.8,
+    "ground_truth": {
+      "Avata": [
+        1.173,
+        2.139,
+        3.167
+      ],
+      "M300": [
+        8.79,
+        -3.269,
+        4.237
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "RADAR",
+        "x": 1.722,
+        "y": 4.149,
+        "z": 3.161,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.708,
+        "y": 2.503,
+        "z": 2.74,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.88
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -52.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 146,
+    "timestamp": 30.0,
+    "ground_truth": {
+      "Avata": [
+        1.134,
+        1.972,
+        3.167
+      ],
+      "M300": [
+        8.778,
+        -3.342,
+        4.24
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 8.756,
+        "y": -3.797,
+        "z": 4.133,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 8.971,
+        "y": -2.022,
+        "z": 6.06,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 1.166,
+        "y": 2.167,
+        "z": 4.277,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.81
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -52.5,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 147,
+    "timestamp": 30.2,
+    "ground_truth": {
+      "Avata": [
+        1.089,
+        1.755,
+        3.169
+      ],
+      "M300": [
+        8.757,
+        -3.45,
+        4.242
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 8.498,
+        "y": -3.132,
+        "z": 4.427,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 9.868,
+        "y": -1.515,
+        "z": 4.312,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 0.322,
+        "y": 0.52,
+        "z": 1.545,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 2.064,
+        "y": 1.06,
+        "z": 2.621,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.89
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -51.8,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 148,
+    "timestamp": 30.4,
+    "ground_truth": {
+      "Avata": [
+        1.05,
+        1.603,
+        3.166
+      ],
+      "M300": [
+        8.738,
+        -3.562,
+        4.243
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "REMOTE_ID",
+        "x": 8.403,
+        "y": -3.191,
+        "z": 4.197,
+        "drone_id": "M300-FRIENDLY-01",
+        "cooperative": true,
+        "confidence": 0.99
+      },
+      {
+        "sensor": "RADAR",
+        "x": 0.393,
+        "y": 2.944,
+        "z": 4.904,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 2.267,
+        "y": 1.207,
+        "z": 2.93,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.78
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -52.2,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  },
+  {
+    "frame": 149,
+    "timestamp": 30.6,
+    "ground_truth": {
+      "Avata": [
+        0.999,
+        1.4,
+        3.162
+      ],
+      "M300": [
+        8.713,
+        -3.689,
+        4.241
+      ]
+    },
+    "detections": [
+      {
+        "sensor": "RADAR",
+        "x": 7.384,
+        "y": -3.612,
+        "z": 5.755,
+        "cooperative": null,
+        "confidence": 0.85
+      },
+      {
+        "sensor": "RADAR",
+        "x": 0.263,
+        "y": -0.815,
+        "z": 2.047,
+        "cooperative": null,
+        "confidence": 0.82
+      },
+      {
+        "sensor": "CAMERA_YOLO",
+        "x": 0.336,
+        "y": 0.87,
+        "z": 1.764,
+        "label": "FPV_Drone",
+        "cooperative": false,
+        "confidence": 0.78
+      }
+    ],
+    "rf_spectrum": {
+      "sensor": "SPECTRUM_ANALYZER",
+      "freq_mhz": 5785.0,
+      "bandwidth_mhz": 20.0,
+      "rssi_dbm": -51.3,
+      "signature": "DJI_O3_FPV_LINK"
+    }
+  }
+]
