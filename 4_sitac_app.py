@@ -1,3 +1,5 @@
+#streamlit run 4_sitac_app.py
+
 import os
 import json
 import numpy as np
